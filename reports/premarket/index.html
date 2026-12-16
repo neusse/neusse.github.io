@@ -29,6 +29,20 @@
       margin: 0 auto;
       padding: 32px 20px 48px;
     }
+    .report-switch {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 10px 0;
+      margin-bottom: 14px;
+      background: var(--bg);
+    }
+    .report-switch a:hover, .report-switch a:focus-visible {
+      text-decoration: underline !important;
+    }
     header {
       border-bottom: 1px solid var(--line);
       margin-bottom: 28px;
@@ -46,6 +60,7 @@
       font-size: 14px;
     }
     main {
+      overflow-x: auto;
       background: var(--paper);
       border: 1px solid var(--line);
       border-radius: 8px;
@@ -120,6 +135,7 @@
 </head>
 <body>
   <div class="page">
+    <nav class="report-switch" aria-label="Daily reports"><a href="https://neusse.github.io/reports/premarket/" aria-current="page" style="background:#17448b;color:#fff;display:inline-block;padding:10px 14px;border-radius:7px;font:600 14px/1.5 Arial,sans-serif;text-decoration:none">Premarket</a> <a href="https://neusse.github.io/reports/opening-confirmation/" style="background:#e6edf8;color:#163e79;display:inline-block;padding:10px 14px;border-radius:7px;font:600 14px/1.5 Arial,sans-serif;text-decoration:none">Opening confirmation</a></nav>
     <header>
       <h1>Premarket replay | December 16, 2026</h1>
       <p>2026-12-16</p>
